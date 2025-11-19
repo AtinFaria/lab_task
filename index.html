@@ -1,0 +1,48 @@
+<html>
+<head>
+    <title>Job Application</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <form id="jobForm" name="jobForm" action="#" method="POST" onsubmit="return validateForm()">
+        <h1>Job Application</h1>
+        <p>Join our team and build your career with us</p>
+
+        <label for="name">Full Name*</label><br>
+        <input type="text" id="name" name="name" value="ab" required>
+        <span class="error" id="nameError"></span><br><br>
+
+        <label for="email">E-mail Address*</label><br>
+        <input type="email" id="email" name="email" value="abc@gmail.com" required>
+        <span class="error" id="emailError"></span><br><br>
+
+        <label for="phone">Phone Number*</label><br>
+        <input type="number" id="phone" name="phone" maxlength="11" value ="0123456789" required>
+        <span class="error" id="phoneError"></span><br><br>
+
+        <label for="password">Password*</label><br>
+        <input type="password" id="password" name="password" required>
+        <span class="error" id="passwordError"></span><br><br>
+
+        <label for="experience">Experience Level*</label><br>
+        <select id="experience" name="experience">
+            <option value="">Select your experience level</option>
+            <option value="entry">Entry Level (0-2 years)</option>
+            <option value="mid">Mid Level (3-5 years)</option>
+            <option value="senior">Senior Level (6-10 years)</option>
+            <option value="executive">Executive (10+ years)</option>
+        </select><span class="error" id="experienceError"></span><br><br>
+
+        <label for="salary">Expected Salary (Amount)*:</label><br>
+        <input type="number" id="salary" name="salary" value="50000" required>
+        <span class="error" id="salaryError"></span><br><br>
+        <label><input type="checkbox" id="terms" required>I agree to the Terms & Conditions and Privacy Policy.*</label>
+        <span class="error" id="termsError"></span><br><br>
+
+        <input type="submit" value="Submit Application">
+    </form>
+
+
+    <script src="myJS.js"></script>
+</body>
+</html>
